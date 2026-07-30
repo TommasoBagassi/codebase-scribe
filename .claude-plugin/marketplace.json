@@ -6,8 +6,8 @@
   "plugins": [
     {
       "name": "codebase-scribe",
-      "description": "Generate, enrich, and maintain agentic development documentation for any codebase",
-      "version": "0.1.0",
+      "description": "Generate, enrich, and maintain agentic development documentation for any codebase. Produces AGENTS.md + topic files with progressive disclosure, drift detection, and SME-directed enrichment.",
+      "version": "1.4.0",
       "source": "./",
       "author": {
         "name": "Tommaso Bagassi"

@@ -121,7 +121,7 @@ Documentation changes are routed through a quality gate powered by a dedicated r
 - **Mechanical pass** — High-confidence filesystem checks (does this path exist? does this function exist?)
 - **Semantic pass** — Lower-confidence content verification (does the doc accurately describe what the code does?)
 
-**No pinned model** — The agent's frontmatter has no `model:` key. Per `docs/contributing.md`'s plugin checklist, `model` is optional for plugins shipping to multiple hosts; leaving it unset avoids tying the review agent to a single host's model catalog.
+**No pinned model** — The agent's frontmatter has no `model:` key. `model` is optional for a plugin agent; leaving it unset avoids tying the review agent to a single host's model catalog and lets it run on whatever model the host selects.
 
 **Human gate** — For large changes (new drafts, major rewrites), the review report is presented for human approval before finalizing.
 
